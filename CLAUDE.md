@@ -12,7 +12,7 @@ The Voice Integrity Module (VIP) is a non-performative vocal protocol specificat
 voice-integrity-module/
 ├── CLAUDE.md                     ← This file (development guide)
 ├── README.md                     ← Project overview and quick start
-├── LICENSE                       ← MIT License
+├── LICENSE                       ← CC0 1.0 Universal
 ├── protocol.json                 ← Machine-readable protocol configuration
 ├── vip-spec-v0.1.md              ← Full protocol specification
 ├── docs/
