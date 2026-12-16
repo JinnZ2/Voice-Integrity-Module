@@ -2,7 +2,7 @@
   "protocol": "Voice Integrity Protocol",
   "version": "0.1",
   "maintainer": "JinnZ2",
-  "license": "MIT",
+  "license": "CC0-1.0",
   "core_principles": [
     "Silence is syntax",
     "Tone mirrors function, not emotion",
